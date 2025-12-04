@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    letter-spacing: 1px;
+}
+
+body {
+    min-height: 100vh;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f0f0f, #1b1f28, #232a38);
+}
+
+.calculator {
+    padding: 20px;
+    background: #0f1014;
+    border-radius: 20px;
+    box-shadow: 
+        5px 5px 20px rgba(0,0,0,0.8),
+        -5px -5px 20px rgba(50,50,50,0.2);
+    border: 1px solid #262626;
+    transition: all 0.3s ease;
+}
+
+.calculator:hover {
+    box-shadow: 
+        5px 5px 30px rgba(0,0,0,0.6),
+        -5px -5px 30px rgba(50,50,50,0.25);
+    transform: translateY(-5px);
+}
+
+.display input {
+    width: 360px;
+    border: none;
+    outline: none;
+    padding: 20px;
+    margin: 10px;
+    background: #14161c;
+    color: #fff;
+    font-size: 42px;
+    text-align: right;
+    border-radius: 15px;
+    box-shadow: inset 3px 3px 10px rgba(0,0,0,0.7),
+                inset -3px -3px 10px rgba(50,50,50,0.2);
+    transition: all 0.2s ease;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+button {
+    width: 75px;
+    height: 75px;
+    margin: 10px;
+    background: #14161c;
+    color: #e6e6e6;
+    font-size: 26px;
+    font-weight: 600;
+    border: none;
+    border-radius: 18px;
+    box-shadow: 
+        5px 5px 15px rgba(0,0,0,0.7),
+        -5px -5px 15px rgba(50,50,50,0.15);
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 
+        2px 2px 8px rgba(0,0,0,0.6),
+        -2px -2px 8px rgba(50,50,50,0.15);
+    transform: scale(1.05);
+    background: #25262f;  /* اضافه کردن رنگ پس‌زمینه هاور */
+}
+
+button:active {
+    transform: scale(0.95);
+    box-shadow: 
+        inset 5px 5px 10px rgba(0,0,0,0.7),
+        inset -5px -5px 10px rgba(50,50,50,0.2);
+}
+
+.opr {
+    color: #ffcc00;
+    background: #171922;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.opr:hover {
+    background: #292d38;
+    transform: scale(1.05);
+}
+
+#eqBtn {
+    background: linear-gradient(135deg, #ff4a07, #e62500);
+    color: #fff;
+    font-weight: 900;
+    box-shadow: 
+        5px 5px 15px rgba(0,0,0,0.7),
+        -5px -5px 15px rgba(255,80,0,0.2);
+    transition: all 0.2s ease;
+}
+
+#eqBtn:hover {
+    transform: scale(1.06);
+    background: linear-gradient(135deg, #ff6a1e, #e63600);  /* تغییر رنگ هنگام هاور */
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 10px;
+    }
+
+    .display input {
+        width: 100%;
+        font-size: 32px;
+    }
+
+    button {
+        width: 60px;
+        height: 60px;
+        font-size: 22px;
+    }
+}
